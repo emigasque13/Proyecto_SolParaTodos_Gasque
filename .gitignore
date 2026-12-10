@@ -28,6 +28,7 @@ ExportedObj/
 
 # Archivos del sistema operativo y builds
 *.apk
+!Builds/*.apk
 *.aab
 *.unitypackage
 *.app
