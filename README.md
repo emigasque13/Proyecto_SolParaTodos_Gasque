@@ -15,6 +15,7 @@ La app muestra cómo la hora del día, la inclinación de los paneles y la sombr
 | Motor | Unity 6 (6000.6.3f1) con Universal Render Pipeline (móvil) |
 | Escena principal | `Assets/Scenes/SampleScene.unity` |
 | Tamaño del APK | 48.7 MB |
+| APK de realidad aumentada | 63.4 MB, en `Builds/SolParaTodos_AR.apk` (ver sección AR) |
 
 ---
 
@@ -39,6 +40,29 @@ Otros comandos del menú `Tools > Sol Para Todos`:
 | Restaurar sombras URP originales | Regresa la distancia de sombras que tenía tu asset de URP. |
 | Eliminar Objetos Generados | Borra todo lo que creó el constructor. |
 | Abrir Guía Rápida | Abre `Assets/SolParaTodos/LEEME_SolParaTodos.md`. |
+
+---
+
+## AR. Versión de realidad aumentada
+
+Además del simulador, el proyecto tiene una app de **realidad aumentada** hecha con **Vuforia Engine 11.4.4** (proyecto Unity `AR-Vuforia`). Al apuntar la cámara al logo de Sol Para Todos (el *Image Target*), aparece el **panel solar en 3D** sobre la imagen; el logo en sí no se muestra.
+
+| Dato | Valor |
+| --- | --- |
+| Archivo | [`Builds/SolParaTodos_AR.apk`](Builds/SolParaTodos_AR.apk) |
+| Tamaño | 63.4 MB |
+| Plataforma | Android 10 (API 29) o superior, ARM64 (Vuforia lo exige) |
+| Qué necesita | Cámara del teléfono. No requiere cuenta ni registro |
+
+**Cómo usarla**
+
+1. Descarga `SolParaTodos_AR.apk` en un teléfono Android e instálalo (hay que permitir apps de orígenes desconocidos, igual que con el simulador).
+2. Abre la app y da permiso a la cámara.
+3. Apunta la cámara al logo de Sol Para Todos, impreso o en otra pantalla. El panel solar aparece encima.
+
+**Versión para navegador.** La misma idea funciona sin instalar nada en la página del proyecto, en la ruta `/ar/` (usa MindAR y three.js, con cámara por HTTPS). Vuforia no puede compilar a WebGL, por eso es una versión aparte. En la landing, el simulador web sigue en `/jugar/`.
+
+**Reconstruirla.** Abre el proyecto `AR-Vuforia` con Unity 6000.6.3f1, activa Vuforia en `Project Settings > XR Plug-in Management`, deja **Minimum API Level en Android 10.0 (API 29)** y compila con `File > Build Profiles > Android`.
 
 ---
 
@@ -189,3 +213,4 @@ SampleScene
 ## Créditos y licencias
 
 - Autor: Emiliano Gasque, Universidad Marista de Mérida.
+
